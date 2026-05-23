@@ -23,7 +23,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-    mo_infinite_scroll: ^0.0.1
+    mo_infinite_scroll: ^1.0.1
 ```
 
 ---

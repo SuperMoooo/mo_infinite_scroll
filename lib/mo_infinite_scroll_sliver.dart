@@ -103,13 +103,36 @@ class MoInfiniteScrollSliver<T> extends StatefulWidget {
 
   // ── Optional parameters ────────────────────────────────────────────────────
 
+  /// Number of items to request per page. Passed directly to [fetcher].
+  /// Defaults to 20.
   final int limit;
+
+  /// How many items from the end should trigger a pre-fetch.
+  /// Defaults to 3.
   final int prefetchOffset;
+
+  /// Optional external controller. Expose this to allow the parent widget to
+  /// trigger refreshes from outside the sliver.
   final MoInfiniteScrollController<T>? controller;
+
+  /// Widget shown while the very first page is loading.
+  /// Defaults to [DefaultLoadingPlaceholder].
   final Widget? loadingPlaceholder;
+
+  /// Widget shown when the list is empty after a successful fetch.
+  /// Defaults to [DefaultEmptyPlaceholder].
   final Widget? emptyPlaceholder;
+
+  /// Widget shown when a fetch throws an error.
+  /// Defaults to [DefaultErrorPlaceholder].
   final Widget? errorPlaceholder;
+
+  /// Optional widget displayed at the end of the list when more items are
+  /// being fetched (pagination loading indicator). If null, no indicator
+  /// is shown.
   final Widget? loadingMoreIndicator;
+
+  /// Optional separator builder, mirroring [SliverList] usage.
   final Widget Function(BuildContext context, int index)? separatorBuilder;
 
   @override

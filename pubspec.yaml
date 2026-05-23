@@ -4,7 +4,7 @@ description: >
     Supports pull-to-refresh, pre-fetch before reaching the end,
     a Sliver variant for custom scroll views, and optional placeholder
     widgets for loading, empty, and error states.
-version: 1.0.0
+version: 1.0.1
 homepage: https://supermoooo.github.io/Portfolio/
 repository: https://github.com/SuperMoooo/mo_infinite_scroll
 

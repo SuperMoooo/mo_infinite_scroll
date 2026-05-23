@@ -97,15 +97,41 @@ class InfiniteScrollFlow<T> extends StatefulWidget {
 
   // ── Optional parameters ────────────────────────────────────────────────────
 
+  /// Number of items to request per page. Passed directly to [fetcher].
+  /// Defaults to 20.
   final int limit;
+
+  /// How many items from the bottom of the list should trigger a pre-fetch.
+  /// Defaults to 3.
   final int prefetchOffset;
+
+  /// Optional external controller. If not provided, the widget manages its
+  /// own internal controller.
   final MoInfiniteScrollController<T>? controller;
+
+  /// Widget shown while the very first page is loading.
+  /// Defaults to [DefaultLoadingPlaceholder].
   final Widget? loadingPlaceholder;
+
+  /// Widget shown when the list is empty after a successful fetch.
+  /// Defaults to [DefaultEmptyPlaceholder].
   final Widget? emptyPlaceholder;
+
+  /// Widget shown when a fetch throws an error.
+  /// Defaults to [DefaultErrorPlaceholder].
   final Widget? errorPlaceholder;
+
+  /// Widget shown at the bottom of the list while loading more pages.
+  /// Defaults to a centred [CircularProgressIndicator].
   final Widget? loadingMoreIndicator;
+
+  /// Padding applied to the underlying [ListView].
   final EdgeInsetsGeometry? padding;
+
+  /// Physics for the underlying [ListView].
   final ScrollPhysics? physics;
+
+  /// Separator builder, mirroring [ListView.separated].
   final Widget Function(BuildContext context, int index)? separatorBuilder;
 
   @override
