@@ -9,7 +9,7 @@ import 'placeholders/default_loading_placeholder.dart';
 ///
 /// ## Minimal usage
 /// ```dart
-/// InfiniteScrollFlow<Post>(
+/// MoInfiniteScroll<Post>(
 ///   fetcher: (page, limit) => api.getPosts(page: page, limit: limit),
 ///   itemBuilder: (context, post) => PostCard(post: post),
 /// )
@@ -19,7 +19,7 @@ import 'placeholders/default_loading_placeholder.dart';
 /// ```dart
 /// final _controller = InfiniteScrollController<Post>();
 ///
-/// InfiniteScrollFlow<Post>(
+/// MoInfiniteScroll<Post>(
 ///   controller: _controller,
 ///   fetcher: (page, limit) => api.getPosts(page: page, limit: limit),
 ///   itemBuilder: (context, post) => PostCard(post: post),
@@ -28,9 +28,9 @@ import 'placeholders/default_loading_placeholder.dart';
 /// // Somewhere else:
 /// _controller.refresh(...);
 /// ```
-class InfiniteScrollFlow<T> extends StatefulWidget {
-  /// Creates an [InfiniteScrollFlow].
-  const InfiniteScrollFlow({
+class MoInfiniteScroll<T> extends StatefulWidget {
+  /// Creates an [MoInfiniteScroll].
+  const MoInfiniteScroll({
     super.key,
 
     // ── Required ────────────────────────────────────────────────────────────
@@ -135,10 +135,10 @@ class InfiniteScrollFlow<T> extends StatefulWidget {
   final Widget Function(BuildContext context, int index)? separatorBuilder;
 
   @override
-  State<InfiniteScrollFlow<T>> createState() => _InfiniteScrollFlowState<T>();
+  State<MoInfiniteScroll<T>> createState() => _MoInfiniteScrollState<T>();
 }
 
-class _InfiniteScrollFlowState<T> extends State<InfiniteScrollFlow<T>> {
+class _MoInfiniteScrollState<T> extends State<MoInfiniteScroll<T>> {
   late MoInfiniteScrollController<T> _controller;
   bool _ownsController = false;
 
@@ -151,7 +151,7 @@ class _InfiniteScrollFlowState<T> extends State<InfiniteScrollFlow<T>> {
   }
 
   @override
-  void didUpdateWidget(covariant InfiniteScrollFlow<T> oldWidget) {
+  void didUpdateWidget(covariant MoInfiniteScroll<T> oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.controller != widget.controller) {
       _disposeOwnedController();
