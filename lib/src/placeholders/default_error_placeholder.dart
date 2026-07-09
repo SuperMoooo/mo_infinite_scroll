@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// The default widget shown when a fetch throws an error.
+/// The default widget shown when the first page fails to load.
 ///
 /// Displays a centred column with an error icon, a message, and an optional
 /// retry button.

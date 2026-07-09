@@ -1,8 +1,16 @@
 name: mo_infinite_scroll
-description: Infinite scroll for Flutter with pull-to-refresh, pre-fetch, a Sliver variant, and customisable loading, empty, and error placeholders.
-version: 1.0.2
+description: Infinite scroll for Flutter with pull-to-refresh, pre-fetch, horizontal lists, error recovery, a Sliver variant, and customisable placeholders.
+version: 2.0.0
 homepage: https://supermoooo.github.io/Portfolio/
 repository: https://github.com/SuperMoooo/mo_infinite_scroll
+issue_tracker: https://github.com/SuperMoooo/mo_infinite_scroll/issues
+
+topics:
+    - infinite-scroll
+    - pagination
+    - listview
+    - lazy-loading
+    - pull-to-refresh
 
 environment:
     sdk: '>=3.0.0 <4.0.0'
